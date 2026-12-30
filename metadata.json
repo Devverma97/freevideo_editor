@@ -1,0 +1,6 @@
+{
+  "name": "FrameStory",
+  "description": "Free, watermark-free photo-to-video editor that runs privately in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
